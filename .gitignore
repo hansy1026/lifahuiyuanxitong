@@ -1,0 +1,45 @@
+# ===== 严禁提交任何会员数据、备份、隐私二维码与敏感配置 =====
+*.zfbak
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.csv
+*.jks
+*.keystore
+.env
+.env.*
+
+# 真实门店微信收款码 / 店主个人微信二维码与含二维码的设计截图
+assets/
+ui-designs/
+zhifang-salon-android/app/src/main/assets/qr/*.jpg
+zhifang-salon-android/app/src/main/assets/qr/*.jpeg
+zhifang-salon-android/app/src/main/assets/qr/*.png
+
+# ===== 超大离线语音/大模型文件与本地工具链 =====
+tools/
+models/
+releases/
+*.onnx
+*.gguf
+*.bin
+*.apk
+*.aab
+*.aar
+zhifang-salon-android/app/src/tablet/assets/models/
+zhifang-salon-android/third_party/
+zhifang-salon-android/app/libs/
+
+# ===== Android / Gradle / IDE 构建产物 =====
+zhifang-salon-android/.gradle/
+zhifang-salon-android/.kotlin/
+zhifang-salon-android/local.properties
+zhifang-salon-android/build/
+zhifang-salon-android/app/build/
+zhifang-salon-android/app/.cxx/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
